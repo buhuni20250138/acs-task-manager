@@ -1,0 +1,14 @@
+[
+  { "id": 1, "title": "Finish React coursework", "description": "Build the task manager SPA", "status": "in-progress", "priority": "high", "dueDate": "2027-01-07", "category": "University" },
+  { "id": 2, "title": "Buy groceries", "description": "Milk, eggs, rice", "status": "todo", "priority": "low", "dueDate": "2026-12-14", "category": "Personal" },
+  { "id": 3, "title": "Book dentist appointment", "description": "Call the clinic", "status": "done", "priority": "medium", "dueDate": "2026-12-10", "category": "Health" },
+  { "id": 4, "title": "Prepare society meeting note", "description": "List discussion points for the next Robotics meeting", "status": "done", "priority": "low", "dueDate": "2026-12-09", "category": "Society" },
+  { "id": 5, "title": "Complete OOP exam revision", "description": "Practise Spring Boot REST API questions", "status": "in-progress", "priority": "high", "dueDate": "2027-01-10", "category": "University" },
+  { "id": 6, "title": "Book dermatologist appointment", "description": "Monthly skin checkup", "status": "todo", "priority": "low", "dueDate": "2026-12-30", "category": "Health" },
+  { "id": 7, "title": "Finish Projectly Sprint tasks", "description": "Review outstanding Product Owner tasks", "status": "todo", "priority": "high", "dueDate": "2026-12-20", "category": "Project" },
+  { "id": 8, "title": "Clean my study desk", "description": "Organise books, notes and study materials", "status": "todo", "priority": "low", "dueDate": "2026-12-19", "category": "Personal" },
+  { "id": 9, "title": "Prepare RAS event budget", "description": "Calculate expenses and organise the budget for the robotics event", "status": "todo", "priority": "high", "dueDate": "2026-12-18", "category": "Society" },
+  { "id": 10, "title": "Organise study timetable", "description": "Create a weekly revision schedule for upcoming exams", "status": "in-progress", "priority": "medium", "dueDate": "2026-12-16", "category": "Personal" },
+  { "id": 11, "title": "Review Projectly design", "description": "Check the Figma screens and suggest improvements", "status": "todo", "priority": "medium", "dueDate": "2026-12-22", "category": "Project" },
+  { "id": 12, "title": "Test task manager application", "description": "Test adding, editing, deleting, searching and filtering tasks", "status": "in-progress", "priority": "high", "dueDate": "2026-12-25", "category": "Project" }
+]
