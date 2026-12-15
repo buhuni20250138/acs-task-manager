@@ -1,5 +1,6 @@
 import type { Task } from '../types/task';
 import StatusBadge from './StatusBadge';
+import { Link } from 'react-router-dom';
 
 interface TaskCardProps {
   task: Task;
@@ -17,6 +18,9 @@ function TaskCard({ task }: TaskCardProps) {
         <p className="small mb-0">
           Priority: <strong>{task.priority}</strong> · Due: {task.dueDate}
         </p>
+        <Link to={`/tasks/${task.id}`} className="btn btn-outline-primary btn-sm mt-3">
+          View details
+        </Link>
       </div>
     </article>
   );
